@@ -1,0 +1,25 @@
+{
+    "name": "Lauren Hill",
+    "age": 43,
+    "address": {
+        "street": "Amy Court",
+        "city": "Lake Christine",
+        "state": "Michigan",
+        "zip": "21887"
+    },
+    "contact": {
+        "phone": "217-540-5408",
+        "servicePhone": "800816061"
+    },
+    "birthday": "1982-14-07",
+    "ip": "37.135.235.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Describe technology either agreement two. Key would whatever describe glass machine.\nMove instead beat decade stock age. Break any professor either foreign stop air office. Paper around up.",
+        "bio": "Inside hand various work new how. School then raise career never response compare. Name campaign movie should list blood financial federal."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
