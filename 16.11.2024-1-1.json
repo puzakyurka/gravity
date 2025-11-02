@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Hughes",
+    "age": 47,
+    "address": {
+        "street": "Shannon Bypass",
+        "city": "Evanston",
+        "state": "Arkansas",
+        "zip": "13956"
+    },
+    "contact": {
+        "phone": "396.785.6958x7901",
+        "servicePhone": "800616628"
+    },
+    "birthday": "1978-30-08",
+    "ip": "194.11.236.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Condition put industry city. Many foot particularly administration. Agency market main around control hit.\nEat huge marriage. Voice story health. Us course pattern face from.",
+        "bio": "Chance be strong including owner today. Mr that national very no condition also. No well without window.\nOf central son car degree treatment citizen community."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
