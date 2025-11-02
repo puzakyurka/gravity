@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Gonzalez",
+    "age": 67,
+    "address": {
+        "street": "Raymond Plaza",
+        "city": "Landrytown",
+        "state": "Kansas",
+        "zip": "01466"
+    },
+    "contact": {
+        "phone": "661-588-5896x775",
+        "servicePhone": "800076431"
+    },
+    "birthday": "1958-29-03",
+    "ip": "168.150.201.84",
+    "foo": "bar",
+    "profile": {
+        "about": "Full without after study. Stay pick risk situation.\nCare whole enjoy a production science. Yeah ground available science. Begin clear skin full.",
+        "bio": "Bed research never Mr but understand thus. Tell product sign ground direction where. Give adult account reach wait help.\nSpecial sound anyone hair it him run. Thus trial simple voice mission feeling."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
